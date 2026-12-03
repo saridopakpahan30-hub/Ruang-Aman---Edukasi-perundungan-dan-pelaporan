@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ruang Aman — Bantuan &amp; kanal resmi</title>
+  <meta name="description" content="Ruang Aman: kenali perundungan, tonton video edukasi untuk anak, remaja & umum, pahami dampaknya, dan laporkan kejadian dengan aman — bisa anonim.">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg?v=20261116-red-pages">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://i.ytimg.com">
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,300..800&family=Fraunces:ital,opsz,wght@1,9..144,400..600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css?v=20261130-final">
+</head>
+<body data-view="bantuan">
+  <input type="checkbox" id="sidebarCheck" class="sidebar-check" aria-hidden="true">
+  <div class="read-progress" id="readProgress" aria-hidden="true"></div>
+  <a class="skip-link" href="#main">Lewati ke konten utama</a>
+
+  <div class="app">
+    <!-- ══════════ HEADER ATAS ══════════ -->
+    <header class="site-header" id="siteHeader">
+      <div class="header-top">
+        <div class="header-left">
+          <label for="sidebarCheck" class="nav-toggle" aria-label="Buka menu samping" title="Buka / tutup menu samping">
+            <svg viewBox="0 0 24 24" class="ic" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M9.5 4v16" stroke="currentColor" stroke-width="1.8"/><path d="M5.8 8h1.4M5.8 11h1.4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+          </label>
+          <a class="brand" href="index.html" aria-label="Ruang Aman — ke dashboard">
+            <svg viewBox="0 0 40 40" class="brand-mark" aria-hidden="true">
+              <defs>
+                <linearGradient id="raStopGrad" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0%" stop-color="#a62626"/>
+                  <stop offset="100%" stop-color="#641216"/>
+                </linearGradient>
+              </defs>
+              <circle cx="20" cy="20" r="18.5" fill="url(#raStopGrad)" stroke="#ffd166" stroke-width="1.6"/>
+              <circle cx="20" cy="20" r="16.2" fill="none" stroke="rgba(255,255,255,0.22)" stroke-width="0.9"/>
+              <path d="M18.8 7.5a1.25 1.25 0 0 1 2.5 0v7.3h.9V8.6a1.2 1.2 0 0 1 2.4 0v6.6h.9v-5.2a1.15 1.15 0 0 1 2.3 0v7.6c0 3.7-2.6 6.2-6.5 6.2-2.9 0-5.1-1.3-6.5-3.6l-2.5-3.9a1.25 1.25 0 0 1 2.1-1.35l1.6 2.1V9.3a1.2 1.2 0 0 1 2.4 0v5.5h.4V7.5Z" fill="#ffffff"/>
+              <text x="20" y="33" text-anchor="middle" font-family="Plus Jakarta Sans, Arial, sans-serif" font-size="7.4" font-weight="900" letter-spacing="1.1" fill="#ffd166">STOP</text>
+            </svg>
+            <span class="brand-word">Ruang<em>Aman</em></span>
+          </a>
+          <h1 class="sr-only" id="topbarView">Bantuan &amp; kanal resmi</h1>
+        </div>
+        <div class="header-actions">
+          <a class="header-sos" href="tel:129" title="Darurat? Hubungi SAPA 129">
+            <svg viewBox="0 0 24 24" class="ic" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
+            SAPA 129
+          </a>
+          <a href="lapor.html" class="btn btn-signal btn-sm header-lapor">
+            <svg viewBox="0 0 24 24" class="ic" aria-hidden="true"><path d="M12 3 4 6v6c0 5 3.4 8.4 8 9 4.6-.6 8-4 8-9V6l-8-3Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="m9 12 2.2 2.2L15.5 10" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <span class="lapor-full">Lapor sekarang</span><span class="lapor-short">Lapor</span>
+          </a>
+          <label for="sidebarCheck" class="burger" aria-label="Buka menu">
+            <span></span><span></span><span></span>
+          </label>
+        </div>
+      </div>
+      <nav class="main-nav" aria-label="Navigasi utama">
+        <a href="index.html" class="nav-link" data-navlink="dashboard" title="Dashboard"><span>Dashboard</span></a>
+        <a href="edukasi.html" class="nav-link" data-navlink="edukasi" title="Edukasi"><span>Edukasi</span></a>
+        <a href="dampak.html" class="nav-link" data-navlink="dampak" title="Tanda &amp; dampak"><span>Dampak</span></a>
+        <a href="peran.html" class="nav-link" data-navlink="peran" title="Peranmu"><span>Peranmu</span></a>
+        <a href="lapor.html" class="nav-link" data-navlink="lapor" title="Lapor kejadian"><span>Lapor</span></a>
+        <a href="lacak.html" class="nav-link" data-navlink="lacak" title="Lacak laporan"><span>Lacak</span></a>
+        <a href="bantuan.html" class="nav-link active" aria-current="page" data-navlink="bantuan" title="Bantuan &amp; kanal resmi"><span>Bantuan</span></a>
+      </nav>
+    </header>
+
+    <!-- ══════════ SIDEBAR (bisa disembunyikan) ══════════ -->
+    <aside class="sidebar" id="sidebar" aria-label="Menu samping" aria-hidden="true">
+      <div class="sidebar-head">
+        <p class="sidebar-title mono">Menu Ruang Aman</p>
+        <label for="sidebarCheck" class="sidebar-close" aria-label="Tutup menu">
+          <svg viewBox="0 0 24 24" class="ic" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>
+        </label>
+      </div>
+
+      <nav class="side-nav" aria-label="Fitur">
+        <p class="side-group mono">Utama</p>
+        <a href="index.html" class="side-link" data-navlink="dashboard">
+          <svg viewBox="0 0 24 24" class="ic" aria-hidden="true"><rect x="3" y="3" width="8" height="8" rx="2" fill="none" stroke="currentColor" stroke-width="1.8"/><rect x="13" y="3" width="8" height="5" rx="2" fill="none" stroke="currentColor" stroke-width="1.8"/><rect x="13" y="10" width="8" height="11" rx="2" fill="none" stroke="currentColor" stroke-width="1.8"/><rect x="3" y="13" width="8" height="8" rx="2" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>
+          <span>Dashboard</span>
+        </a>
+        <p class="side-group mono">Belajar</p>
+        <a href="edukasi.html" class="side-link" data-navlink="edukasi">
+          <svg viewBox="0 0 24 24" class="ic" aria-hidden="true"><path d="M12 6c-2-1.4-4.5-2-7-2v14c2.5 0 5 .6 7 2 2-1.4 4.5-2 7-2V4c-2.5 0-5 .6-7 2Zm0 0v14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
+          <span>Edukasi</span>
+        </a>
+        <a href="dampak.html" class="side-link" data-navlink="dampak">
+          <svg viewBox="0 0 24 24" class="ic" aria-hidden="true"><path d="M3 12h4l2-6 4 12 2-6h6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <span>Tanda &amp; dampak</span>
+        </a>
+        <a href="peran.html" class="side-link" data-navlink="peran">
+          <svg viewBox="0 0 24 24" class="ic" aria-hidden="true"><circle cx="8" cy="8" r="3" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="17" cy="9" r="2.4" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M3 20c0-3 2.2-5 5-5s5 2 5 5M14.5 15.4c.7-.3 1.5-.4 2.5-.4 2.2 0 4 1.6 4 4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+          <span>Peranmu</span>
+        </a>
+        <p class="side-group mono">Aksi</p>
+        <a href="lapor.html" class="side-link" data-navlink="lapor">
+          <svg viewBox="0 0 24 24" class="ic" aria-hidden="true"><path d="M12 3 4 6v6c0 5 3.4 8.4 8 9 4.6-.6 8-4 8-9V6l-8-3Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="m9 12 2.2 2.2L15.5 10" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <span>Lapor kejadian</span>
+        </a>
+        <a href="lacak.html" class="side-link" data-navlink="lacak">
+          <svg viewBox="0 0 24 24" class="ic" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="m16.5 16.5 4.5 4.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+          <span>Lacak laporan</span>
+        </a>
+        <p class="side-group mono">Dukungan</p>
+        <a href="bantuan.html" class="side-link active" aria-current="page" data-navlink="bantuan">
+          <svg viewBox="0 0 24 24" class="ic" aria-hidden="true"><path d="M12 20s-7-4.4-7-9.5A4 4 0 0 1 12 8a4 4 0 0 1 7 2.5C19 15.6 12 20 12 20Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
+          <span>Bantuan &amp; kanal resmi</span>
+        </a>
+      </nav>
+
+      <div class="side-foot">
+        <div class="side-emergency">
+          <p class="side-emergency-label mono">Darurat sekarang?</p>
+          <a href="tel:110">Polisi 110</a>
+          <a href="tel:129">SAPA 129</a>
+          <a href="https://wa.me/628111129129" target="_blank" rel="noopener">WA 08111-129-129</a>
+        </div>
+        <p class="side-demo mono" id="storageBadge">Penyimpanan lokal · perangkat ini</p>
+      </div>
+    </aside>
+    <label for="sidebarCheck" class="sidebar-scrim" aria-label="Tutup menu"></label>
+
+    <!-- ══════════ KONTEN ══════════ -->
+    <div class="main-wrap">
+      <main id="main" class="main" tabindex="-1">
+        <section class="view" data-view="bantuan" aria-label="Bantuan dan kanal resmi">
+          <header class="view-hero">
+            <div class="view-hero-bg" style="background-image:url('assets/support.jpg')" role="img" aria-label="Seseorang merangkul temannya yang sedang sedih di bangku taman — dukungan dan pendampingan"></div>
+            <div class="view-hero-inner">
+              <span class="section-eyebrow">Kanal resmi</span>
+              <h2>Kamu tidak harus melewati ini <em>sendiri.</em></h2>
+              <p class="lead">Jika kamu atau orang terdekatmu butuh bantuan segera, hubungi kanal resmi berikut — gratis dan rahasia.</p>
+            </div>
+          </header>
+          <div class="view-body">
+            <div class="directory reveal">
+              <div class="directory-head mono"><span>Layanan</span><span>Cakupan</span><span>Hubungi</span></div>
+              <article class="directory-row">
+                <div class="dir-service">
+                  <span class="dir-ic dir-ic-amber"><svg viewBox="0 0 24 24" class="ic" aria-hidden="true"><path d="M5 4h4l1.5 4.5L8 10a12 12 0 0 0 6 6l1.5-2.5L20 15v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg></span>
+                  <div><h3>SAPA 129</h3><p class="dir-org">Kementerian PPPA</p></div>
+                </div>
+                <p class="dir-desc">Pengaduan kekerasan terhadap perempuan dan anak, dengan pendampingan dan rujukan.</p>
+                <div class="dir-actions">
+                  <a href="tel:129" class="btn btn-dark btn-sm">Telepon 129</a>
+                  <a href="https://wa.me/628111129129" target="_blank" rel="noopener" class="btn btn-paper-ghost btn-sm">WA 08111-129-129</a>
+                  <a href="https://laporsapa129.kemenpppa.go.id/" target="_blank" rel="noopener" class="dir-web">laporsapa129.kemenpppa.go.id
+                    <svg viewBox="0 0 24 24" class="ic" aria-hidden="true"><path d="M14 5h5v5m0-5-8 8M9 5H5v14h14v-4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  </a>
+                </div>
+              </article>
+              <article class="directory-row">
+                <div class="dir-service">
+                  <span class="dir-ic dir-ic-signal"><svg viewBox="0 0 24 24" class="ic" aria-hidden="true"><path d="M12 3 4 6v6c0 5 3.4 8.4 8 9 4.6-.6 8-4 8-9V6l-8-3Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M12 8v4m0 3.5v.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></span>
+                  <div><h3>Polisi 110</h3><p class="dir-org">Layanan darurat Polri</p></div>
+                </div>
+                <p class="dir-desc">Untuk bahaya yang sedang berlangsung, ancaman keselamatan, atau tindak pidana. Gratis, 24 jam.</p>
+                <div class="dir-actions"><a href="tel:110" class="btn btn-dark btn-sm">Telepon 110</a></div>
+              </article>
+              <article class="directory-row">
+                <div class="dir-service">
+                  <span class="dir-ic dir-ic-safe"><svg viewBox="0 0 24 24" class="ic" aria-hidden="true"><path d="M12 20s-7-4.4-7-9.5A4 4 0 0 1 12 8a4 4 0 0 1 7 2.5C19 15.6 12 20 12 20Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M8 12h2l1-2 1.6 4 1-2H16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+                  <div><h3>119 ext. 8</h3><p class="dir-org">Kemenkes — SEJIWA / Healing119.id</p></div>
+                </div>
+                <p class="dir-desc">Dukungan kesehatan jiwa dan konseling psikologis awal, gratis sepanjang hari.</p>
+                <div class="dir-actions">
+                  <a href="tel:119" class="btn btn-dark btn-sm">Telepon 119 → 8</a>
+                  <a href="https://healing119.id" target="_blank" rel="noopener" class="dir-web">healing119.id
+                    <svg viewBox="0 0 24 24" class="ic" aria-hidden="true"><path d="M14 5h5v5m0-5-8 8M9 5H5v14h14v-4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  </a>
+                </div>
+              </article>
+            </div>
+
+          </div>
+        </section>
+      </main>
+
+      <!-- ══════════ FOOTER ══════════ -->
+      <footer class="footer">
+        <div class="footer-grid">
+          <div class="footer-brand">
+            <a class="brand" href="index.html" aria-label="Ruang Aman — ke dashboard">
+              <svg viewBox="0 0 40 40" class="brand-mark" aria-hidden="true">
+              <defs>
+                <linearGradient id="raStopGrad" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0%" stop-color="#a62626"/>
+                  <stop offset="100%" stop-color="#641216"/>
+                </linearGradient>
+              </defs>
+              <circle cx="20" cy="20" r="18.5" fill="url(#raStopGrad)" stroke="#ffd166" stroke-width="1.6"/>
+              <circle cx="20" cy="20" r="16.2" fill="none" stroke="rgba(255,255,255,0.22)" stroke-width="0.9"/>
+              <path d="M18.8 7.5a1.25 1.25 0 0 1 2.5 0v7.3h.9V8.6a1.2 1.2 0 0 1 2.4 0v6.6h.9v-5.2a1.15 1.15 0 0 1 2.3 0v7.6c0 3.7-2.6 6.2-6.5 6.2-2.9 0-5.1-1.3-6.5-3.6l-2.5-3.9a1.25 1.25 0 0 1 2.1-1.35l1.6 2.1V9.3a1.2 1.2 0 0 1 2.4 0v5.5h.4V7.5Z" fill="#ffffff"/>
+              <text x="20" y="33" text-anchor="middle" font-family="Plus Jakarta Sans, Arial, sans-serif" font-size="7.4" font-weight="900" letter-spacing="1.1" fill="#ffd166">STOP</text>
+            </svg>
+              <span class="brand-word">Ruang<em>Aman</em></span>
+            </a>
+            <p>Platform edukasi dan pelaporan perundungan. Karena setiap cerita layak didengar, dan setiap orang berhak merasa aman.</p>
+          </div>
+          <nav class="footer-col" aria-label="Jelajah">
+            <h4>Jelajah</h4>
+            <a href="edukasi.html">Edukasi &amp; video</a>
+            <a href="dampak.html">Tanda &amp; dampak</a>
+            <a href="peran.html">Peranmu</a>
+            <a href="lapor.html">Lapor</a>
+            <a href="lacak.html">Lacak laporan</a>
+          </nav>
+          <div class="footer-col">
+            <h4>Darurat</h4>
+            <a href="tel:110">Polisi — 110</a>
+            <a href="tel:129">SAPA — 129</a>
+            <a href="https://wa.me/628111129129" target="_blank" rel="noopener">WA 08111-129-129</a>
+            <a href="tel:119">Kesehatan jiwa — 119 ext. 8</a>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>© 2026 Ruang Aman. Dibuat dengan peduli.</p>
+          <p class="mono">RA · EDUKASI · PELAPORAN · PENDAMPINGAN</p>
+        </div>
+      </footer>
+    </div>
+  </div>
+</body>
+</html>
